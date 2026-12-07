@@ -1,0 +1,5 @@
+Report: details_2026.12.07_01.13.06.klr (857394 bytes)
+		<Event Time="01:18:49.429" Action="Checked" Object="E:\Учебная практика\.проверка24\набор\inventory.csv" Info="OK" />
+		<Event Time="01:18:49.431" Action="Checked" Object="E:\Учебная практика\.проверка24\набор\inventory.zip//inventory.csv" Info="OK" />
+		<Event Time="01:18:49.432" Action="Checked" Object="E:\Учебная практика\.проверка24\набор\inventory.zip" Info="OK" />
+Report: report_2026.12.07_01.12.57.klr (2685 bytes)
