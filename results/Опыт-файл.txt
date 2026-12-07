@@ -1,0 +1,6 @@
+MpCmdRun.exe -Scan -ScanType 3 -File "E:\Учебная практика\.проверка24\набор\inventory.csv"
+Scan starting...
+Scan finished.
+Scanning E:\Учебная практика\.проверка24\набор\inventory.csv found no threats.
+Код завершения: 0
+Время, мс: 50
